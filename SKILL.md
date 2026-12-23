@@ -24,7 +24,7 @@ Se a pessoa não escolher o estilo, use fundo escuro com cores de destaque e dig
 - O que ainda não existe (currículo, artigos) aparece como "Soon", sem link.
 - Animações lentas e suaves, desativadas com `prefers-reduced-motion`.
 - Bom contraste, foco visível no teclado e texto alternativo na foto.
-- E-mail montado por script para dificultar robôs de spam.
+- E-mail escondido, que aparece quando a pessoa passa o dedo por cima (também com mouse e tecla Enter). Avisar que isso não impede robôs que leem o código.
 - `<meta name="robots" content="noindex">` para pedir que buscadores não listem a página. Avisar a pessoa.
 
 ## 3. Foto
@@ -38,6 +38,7 @@ Se a pessoa não escolher o estilo, use fundo escuro com cores de destaque e dig
 - Confirmar que só há dados que a pessoa pediu para publicar.
 
 ## 5. Publicar no GitHub Pages
+0. O nome de usuário aparece no endereço: sugerir um que não revele o e-mail nem dados pessoais.
 1. Criar um repositório público chamado `seuusuario.github.io`.
 2. Usar **Add file → Upload files**, enviar o `index.html` e confirmar.
 3. Aguardar alguns minutos e abrir `https://seuusuario.github.io`.
