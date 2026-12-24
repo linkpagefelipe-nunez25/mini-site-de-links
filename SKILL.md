@@ -28,7 +28,7 @@ Se a pessoa não escolher o estilo, use fundo escuro com cores de destaque e dig
 - Extras (oferecer e incluir se a pessoa quiser):
   - Saudação (bom dia, boa tarde ou boa noite) conforme o horário de quem visita.
   - Rastro de cor bem leve quando a pessoa passa o dedo no e-mail.
-  - Raspadinha que revela um QR Code estilizado da própria página. Criar depois de saber o endereço, com bom contraste, e testar a leitura antes de publicar.
+  - QR Code pequeno e estilizado da própria página, no final. Criar depois de saber o endereço, com bom contraste, e testar a leitura antes de publicar.
 - `<meta name="robots" content="noindex">` para pedir que buscadores não listem a página. Avisar a pessoa.
 
 ## 3. Foto
