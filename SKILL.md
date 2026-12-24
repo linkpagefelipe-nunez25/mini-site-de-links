@@ -26,7 +26,7 @@ Se a pessoa não escolher o estilo, use fundo escuro com cores de destaque e dig
 - Bom contraste, foco visível no teclado e texto alternativo na foto.
 - E-mail escondido, que aparece quando a pessoa passa o dedo por cima (também com mouse e tecla Enter). Avisar que isso não impede robôs que leem o código.
 - Extras (oferecer e incluir se a pessoa quiser):
-  - Saudação (bom dia, boa tarde ou boa noite) conforme o horário de quem visita.
+  - Saudação no topo da página (bom dia, boa tarde ou boa noite) conforme o horário de quem visita.
   - Rastro de cor bem leve quando a pessoa passa o dedo no e-mail.
   - Botão de compartilhar no canto superior: abre o menu do celular e, se não houver, copia o link.
 - `<meta name="robots" content="noindex">` para pedir que buscadores não listem a página. Avisar a pessoa.
